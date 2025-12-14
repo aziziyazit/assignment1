@@ -1,0 +1,14 @@
+
+.body-style {
+    background-color: yellow;
+}
+
+.hobbies-style {
+    font-weight: bold;
+    font-size: 24px;
+    color: blue;
+}
+
+.hobby-item {
+    font-style: italic;
+}
